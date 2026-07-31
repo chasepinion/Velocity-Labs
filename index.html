@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Velocity Labs | Youth Combine Testing</title>
+  <title>Velocity Labs | Online Sprint Form Analysis</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.6; color: #1a1a2e; }
     .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
     
-    /* Header */
     header { background: #0f172a; color: white; padding: 1.2rem 0; position: sticky; top: 0; z-index: 100; }
     header .container { display: flex; justify-content: space-between; align-items: center; }
     .logo { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.5px; }
@@ -17,38 +16,37 @@
     nav a { color: white; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
     nav a:hover { color: #38bdf8; }
 
-    /* Hero */
-    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: white; padding: 6rem 0 5rem; text-align: center; }
-    .hero h1 { font-size: 2.8rem; margin-bottom: 1rem; line-height: 1.2; }
-    .hero p { font-size: 1.25rem; max-width: 600px; margin: 0 auto 2rem; opacity: 0.9; }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: white; padding: 5.5rem 0 4.5rem; text-align: center; }
+    .hero h1 { font-size: 2.6rem; margin-bottom: 1rem; line-height: 1.2; }
+    .hero p { font-size: 1.2rem; max-width: 620px; margin: 0 auto 2rem; opacity: 0.9; }
     .btn { display: inline-block; background: #38bdf8; color: #0f172a; padding: 0.9rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: 0.2s; }
     .btn:hover { background: #7dd3fc; transform: translateY(-2px); }
 
-    /* Sections */
     section { padding: 4.5rem 0; }
     h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
     .section-intro { text-align: center; max-width: 650px; margin: 0 auto 3rem; color: #475569; }
 
-    /* Features */
     .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
     .feature { background: #f8fafc; padding: 2rem; border-radius: 12px; border: 1px solid #e2e8f0; }
     .feature h3 { margin-bottom: 0.75rem; color: #0f172a; }
     .feature p { color: #475569; }
 
-    /* How it works */
     .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; text-align: center; }
     .step-num { background: #38bdf8; color: #0f172a; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; margin: 0 auto 1rem; }
 
-    /* About */
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; max-width: 900px; margin: 0 auto; }
+    .price-card { background: white; border: 2px solid #e2e8f0; border-radius: 12px; padding: 2rem; text-align: center; }
+    .price-card.featured { border-color: #38bdf8; transform: scale(1.03); }
+    .price { font-size: 2.2rem; font-weight: 700; color: #0f172a; margin: 1rem 0; }
+    .price span { font-size: 1rem; font-weight: 400; color: #64748b; }
+
     .about { background: #f1f5f9; }
     .about-content { max-width: 700px; margin: 0 auto; text-align: center; }
 
-    /* CTA */
     .cta { background: #0f172a; color: white; text-align: center; padding: 5rem 0; }
     .cta h2 { color: white; }
-    .cta p { opacity: 0.85; margin-bottom: 2rem; }
+    .cta p { opacity: 0.85; margin-bottom: 1.5rem; max-width: 550px; margin-left: auto; margin-right: auto; }
 
-    /* Footer */
     footer { background: #020617; color: #94a3b8; text-align: center; padding: 2rem 0; font-size: 0.9rem; }
   </style>
 </head>
@@ -57,61 +55,65 @@
     <div class="container">
       <div class="logo">Velocity <span>Labs</span></div>
       <nav>
-        <a href="#offer">What We Offer</a>
         <a href="#how">How It Works</a>
+        <a href="#pricing">Pricing</a>
         <a href="#about">About</a>
-        <a href="#contact">Book</a>
+        <a href="#start">Get Started</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="container">
-      <h1>Real Numbers.<br>Real Feedback.<br>Real Improvement.</h1>
-      <p>Professional youth combine testing with electronic timing gates and expert sprint form analysis.</p>
-      <a href="#contact" class="btn">Book a Testing Day</a>
+      <h1>Expert Sprint Form Analysis<br>From Anywhere</h1>
+      <p>Send your video. Get clear, actionable feedback from an experienced track coach so you can run faster and more efficiently.</p>
+      <a href="#start" class="btn">Get Your Analysis</a>
     </div>
   </section>
 
-  <section id="offer">
+  <section id="how">
     <div class="container">
-      <h2>What We Offer</h2>
-      <p class="section-intro">Pop-up combine testing designed for youth and high school athletes who want accurate data and clear next steps.</p>
-      <div class="features">
-        <div class="feature">
-          <h3>Electronic Timing</h3>
-          <p>Laser-accurate sprint times using professional timing gates — no hand-timing guesswork.</p>
+      <h2>How It Works</h2>
+      <p class="section-intro">Simple process. Professional feedback.</p>
+      <div class="steps">
+        <div>
+          <div class="step-num">1</div>
+          <h3>Send Payment</h3>
+          <p>Pay securely via Venmo, Cash App, or PayPal.</p>
         </div>
-        <div class="feature">
-          <h3>Key Athletic Tests</h3>
-          <p>40-yard dash (with splits), pro-agility, vertical jump, broad jump, and more.</p>
+        <div>
+          <div class="step-num">2</div>
+          <h3>Submit Your Video</h3>
+          <p>Fill out a short form and upload or link your sprint video.</p>
         </div>
-        <div class="feature">
-          <h3>Form Insights</h3>
-          <p>Expert eye on sprint mechanics so athletes leave with more than just numbers.</p>
+        <div>
+          <div class="step-num">3</div>
+          <h3>Get Your Breakdown</h3>
+          <p>Receive clear feedback, key cues, and drills within a few days.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="how" style="background: #f8fafc;">
+  <section id="pricing" style="background: #f8fafc;">
     <div class="container">
-      <h2>How It Works</h2>
-      <div class="steps">
-        <div>
-          <div class="step-num">1</div>
-          <h3>Book a Date</h3>
-          <p>Choose a pop-up testing day that works for your group or individual athletes.</p>
+      <h2>Pricing</h2>
+      <p class="section-intro">Straightforward pricing with no subscriptions.</p>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Single Analysis</h3>
+          <div class="price">$89</div>
+          <p>Full review of your sprint video + written feedback and key drills.</p>
         </div>
-        <div>
-          <div class="step-num">2</div>
-          <h3>Show Up & Test</h3>
-          <p>Warm up, move through the stations, and get clean, reliable data.</p>
+        <div class="price-card featured">
+          <h3>Detailed Analysis</h3>
+          <div class="price">$129</div>
+          <p>Video markup + written report + recorded video explanation from the coach.</p>
         </div>
-        <div>
-          <div class="step-num">3</div>
-          <h3>Get Results</h3>
-          <p>Receive times, rankings, and practical feedback you can actually use.</p>
+        <div class="price-card">
+          <h3>3-Analysis Pack</h3>
+          <div class="price">$249</div>
+          <p>Three analyses over time so you can track improvement.</p>
         </div>
       </div>
     </div>
@@ -120,23 +122,28 @@
   <section id="about" class="about">
     <div class="container">
       <div class="about-content">
-        <h2>Built by a Coach Who Gets It</h2>
-        <p>Velocity Labs is led by a former successful college track & field coach who now works with elementary PE students and high school varsity athletes. With years of experience using professional timing systems and video analysis, the focus is simple: give young athletes honest data and clear ways to improve.</p>
+        <h2>Built by an Experienced Track Coach</h2>
+        <p>Velocity Labs is led by a former successful college track & field coach who now works with elementary PE students and high school varsity athletes. With years of experience using video analysis and timing systems, the focus is simple: give athletes honest, useful feedback they can actually apply.</p>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="cta">
+  <section id="start" class="cta">
     <div class="container">
-      <h2>Ready to Get Accurate Numbers?</h2>
-      <p>Whether you’re a parent, athlete, or coach looking to host a testing day — let’s talk.</p>
-      <a href="mailto:youremail@example.com" class="btn">Get in Touch</a>
+      <h2>Ready to Improve Your Sprint Form?</h2>
+      <p>Send payment, then submit your video. You’ll receive clear, personalized feedback within a few days.</p>
+      <p style="margin-top: 1.5rem; font-size: 1.1rem;">
+        <strong>Payment:</strong> Venmo / Cash App / PayPal<br>
+        <strong>Then submit here:</strong> <a href="#" style="color: #38bdf8;">Submission Form</a>
+      </p>
+      <br>
+      <a href="mailto:youremail@example.com" class="btn">Questions? Email Me</a>
     </div>
   </section>
 
   <footer>
     <div class="container">
-      <p>© 2026 Velocity Labs. Professional youth athletic testing.</p>
+      <p>© 2026 Velocity Labs. Online sprint form analysis.</p>
     </div>
   </footer>
 </body>
